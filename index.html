@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | ภัทรภรณ์ วงษ์พระจันทร์</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===== Reset ===== */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f4f6fb;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    a { text-decoration: none; }
+
+    /* ===== Header ===== */
+    header {
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #fff;
+    }
+
+    .navbar {
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 700;
+    }
+
+    .menu {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    .menu a {
+      color: #fff;
+      font-weight: 500;
+    }
+
+    /* ===== Hero ===== */
+    .hero {
+      max-width: 1200px;
+      margin: auto;
+      padding: 80px 40px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 span { color: #ffdd59; }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 32px;
+      background: #ff4757;
+      color: #fff;
+      border-radius: 30px;
+      font-weight: 600;
+    }
+
+    .hero img {
+      width: 260px;
+      border-radius: 50%;
+      border: 6px solid #fff;
+      justify-self: center;
+    }
+
+    /* ===== Section ===== */
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 80px 40px;
+      animation: fadeUp 1s ease both;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2.1rem;
+      margin-bottom: 40px;
+      color: #1e3c72;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===== About ===== */
+    .about p {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+      font-size: 1.05rem;
+    }
+
+    /* ===== Skills ===== */
+    .skills {
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .skill { margin-bottom: 25px; }
+
+    .skill span { font-weight: 600; }
+
+    .bar {
+      background: #ddd;
+      height: 12px;
+      border-radius: 20px;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+
+    .bar div {
+      height: 100%;
+      border-radius: 20px;
+      animation: load 2s ease;
+    }
+
+    .html { width: 70%; background: #1e90ff; }
+    .network { width: 65%; background: #ff4757; }
+    .team { width: 85%; background: #2ed573; }
+
+    @keyframes load { from { width: 0; } }
+
+    /* ===== Experience / Projects ===== */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover { transform: translateY(-8px); }
+
+    .card h3 { margin-bottom: 10px; color: #2a5298; }
+
+    /* ===== Contact ===== */
+    .contact {
+      text-align: center;
+      background: #1e3c72;
+      color: #fff;
+      border-radius: 20px;
+    }
+
+    .contact p { margin: 8px 0; }
+
+    /* ===== Footer ===== */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: #fff;
+      font-size: 0.9rem;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .hero img { margin-top: 30px; }
+      .menu { flex-wrap: wrap; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">MyPortfolio</div>
+    <ul class="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <div>
+      <h1><span>ภัทรภรณ์</span><br>วงษ์พระจันทร์</h1>
+      <p>IT Student | Frontend Developer</p>
+      <a href="#contact" class="btn">Hire Me</a>
+    </div>
+    <img src="07.jpg" alt="Profile">
+  </div>
+</header>
+
+<section id="about" class="about">
+  <h2>Professional Summary</h2>
+  <p>
+    นักศึกษาด้านเทคโนโลยีสารสนเทศที่มีความสนใจงานสาย IT และ Frontend Development
+    มีพื้นฐานด้านการเขียนโปรแกรม ระบบเครือข่าย และการทำงานเป็นทีม
+    พร้อมเรียนรู้เทคโนโลยีใหม่ และพัฒนาตนเองเพื่อเติบโตในสายอาชีพ
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill">
+      <span>Programming (HTML / CSS / Basic JS)</span>
+      <div class="bar"><div class="html"></div></div>
+    </div>
+    <div class="skill">
+      <span>Network & IT Support</span>
+      <div class="bar"><div class="network"></div></div>
+    </div>
+    <div class="skill">
+      <span>Teamwork & Communication</span>
+      <div class="bar"><div class="team"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Experience & Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>IT Project / Report</h3>
+      <p>จัดทำรายงานและโปรเจกต์เกี่ยวกับระบบสารสนเทศและเทคโนโลยี</p>
+    </div>
+    <div class="card">
+      <h3>Website Design</h3>
+      <p>ออกแบบและพัฒนาเว็บไซต์ด้วย HTML และ CSS</p>
+    </div>
+    <div class="card">
+      <h3>Network Practice</h3>
+      <p>ฝึกวางระบบเครือข่ายและการแก้ไขปัญหาเบื้องต้น</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>Email:pattarapornwongpracha52@gmail.com</p>
+</section>
+
+<footer>
+  © 2025 Portfolio | Phattharaphon Wongphrachan
+</footer>
+
+</body>
+</html>
